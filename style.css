@@ -1,0 +1,16 @@
+body{
+background-color: azure;
+}
+h1{
+    color: white;
+    background-color: navy;
+    text-align: center;
+    font-size: 60px;
+}
+.imagem{
+    text-align: center;
+}
+p{
+    color: darkslateblue;
+   font-size: 30px;
+}
